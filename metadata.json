@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — AI Smart Travel",
+  "description": "Intelligent travel planning platform with AI itineraries, budget calculation, group expense splitting, interactive Google Maps, hotel comparison, travel calendar, live weather, and PDF/email reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
